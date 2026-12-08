@@ -6,12 +6,18 @@ Op de site staan het huis, de omgeving, en een aanvraagpagina. Een aanvraag is n
 
 ## Lokaal draaien
 
+Eerst de map clonen. `npm` moet in die map draaien, niet in je thuismap.
+
 ```bash
+git clone https://github.com/Johannes0402/cabana-el-ojoche.git
+cd cabana-el-ojoche
 npm install
 npm run dev
 ```
 
 Open daarna [http://127.0.0.1:4327](http://127.0.0.1:4327).
+
+Je hebt Node 20 of nieuwer nodig.
 
 De site is in het Spaans (Latijns-Amerikaans) en het Engels. De taalknoppen staan rechtsboven. Er is geen Nederlandse versie.
 
