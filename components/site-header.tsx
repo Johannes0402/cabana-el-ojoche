@@ -1,0 +1,74 @@
+"use client"
+
+import Link from "next/link"
+import { usePathname } from "next/navigation"
+import { useI18n } from "@/components/language"
+import type { Lang } from "@/lib/types"
+import { cn } from "cn"
+
+const languages: Lang[] = ["es", "en"]
+
+export function SiteHeader() {
+  const { lang, setLang, t } = useI18n()
+  const pathname = usePathname()
+  const links = [
+    { href: "/", label: t.nav.home },
+    { href: "/cabana", label: t.nav.cabin },
+    { href: "/omgeving", label: t.nav.area },
+    { href: "/aanvraag", label: t.nav.request },
+  ]
+
+  return (
+    <header className="sticky top-0 z-40 border-b border-border/80 bg-background/90 backdrop-blur-md">
+      <a
+        href="#inhoud"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground"
+      >
+        {t.skip}
+      </a>
+      <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3 md:px-6">
+        <Link href="/" className="shrink-0 font-heading text-2xl leading-none tracking-tight text-ink">
+          El Ojoche
+        </Link>
+        <nav className="flex min-w-0 flex-1 items-center gap-1 overflow-x-auto" aria-label="Menu">
+          {links.map((link) => {
+            const active = pathname === link.href
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                aria-current={active ? "page" : undefined}
+                className={cn(
+                  "shrink-0 rounded-full px-3 py-1.5 text-sm transition-colors",
+                  active
+                    ? "bg-primary text-primary-foreground"
+                    : "text-foreground/80 hover:bg-sand hover:text-foreground"
+                )}
+              >
+                {link.label}
+              </Link>
+            )
+          })}
+        </nav>
+        <div className="flex shrink-0 items-center gap-1" role="group" aria-label="Language">
+          {languages.map((code) => (
+            <button
+              key={code}
+              type="button"
+              onClick={() => setLang(code)}
+              aria-pressed={lang === code}
+              className={cn(
+                "rounded-md px-2 py-1 text-xs font-medium tracking-wide uppercase",
+                lang === code
+                  ? "bg-ink text-primary-foreground"
+                  : "text-muted-foreground hover:text-foreground"
+              )}
+            >
+              {code}
+            </button>
+          ))}
+        </div>
+      </div>
+    </header>
+  )
+}
