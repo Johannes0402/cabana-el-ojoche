@@ -1,0 +1,561 @@
+import type { Lang } from "@/lib/types"
+
+export type Copy = {
+  skip: string
+  nav: { home: string; cabin: string; area: string; request: string }
+  hero: {
+    kicker: string
+    title: string
+    lead: string
+    primary: string
+    secondary: string
+    score: string
+  }
+  story: { eyebrow: string; title: string; p1: string; p2: string }
+  facts: { label: string; value: string }[]
+  host: { eyebrow: string; title: string; body: string }
+  reviewsTitle: string
+  reviewsLead: string
+  reviews: { name: string; place: string; quote: string }[]
+  scores: { label: string; value: string }[]
+  homeCta: { title: string; body: string; button: string }
+  gallery: {
+    title: string
+    lead: string
+    all: string
+    house: string
+    garden: string
+    island: string
+    open: string
+    close: string
+    prev: string
+    next: string
+    count: string
+  }
+  cabin: {
+    eyebrow: string
+    title: string
+    lead: string
+    sleepTitle: string
+    sleepBody: string
+    kitchenTitle: string
+    kitchenBody: string
+    outsideTitle: string
+    outsideBody: string
+    rulesTitle: string
+    rules: string[]
+    practicalTitle: string
+    practical: { label: string; value: string }[]
+  }
+  area: {
+    eyebrow: string
+    title: string
+    lead: string
+    p1: string
+    p2: string
+    nearTitle: string
+    near: { place: string; distance: string; note: string }[]
+    doTitle: string
+    doItems: string[]
+    mapTitle: string
+    mapLink: string
+    addressLabel: string
+    address: string
+  }
+  form: {
+    eyebrow: string
+    title: string
+    lead: string
+    asideTitle: string
+    aside: string[]
+    name: string
+    email: string
+    phone: string
+    phoneHint: string
+    checkIn: string
+    checkOut: string
+    guests: string
+    guestOne: string
+    guestTwo: string
+    arrival: string
+    arrivalUnset: string
+    arrivalUnsure: string
+    pets: string
+    note: string
+    noteHint: string
+    rules: string
+    submit: string
+    errors: {
+      name: string
+      email: string
+      dates: string
+      missing: string
+      past: string
+      arrival: string
+      rules: string
+    }
+    successTitle: string
+    successBody: string
+    copy: string
+    copied: string
+    mail: string
+    another: string
+    savedTitle: string
+    savedEmpty: string
+    remove: string
+    nights: string
+    petsYes: string
+    petsNo: string
+    price: string
+  }
+  footer: { line: string; note: string; booking: string }
+}
+
+export const copy: Record<Lang, Copy> = {
+  es: {
+    skip: "Ir al contenido",
+    nav: { home: "La casa", cabin: "Estadía", area: "Ometepe", request: "Solicitud" },
+    hero: {
+      kicker: "Balgüe · Isla de Ometepe",
+      title: "Cabaña El Ojoche",
+      lead: "Una casa de madera y bambú, una hamaca bajo el techo de teja, y un jardín donde los bananos cuelgan sobre la mesa. La casa entera es tuya.",
+      primary: "Pedir estas fechas",
+      secondary: "Ver las 19 fotos",
+      score: "9,2 · maravilloso · 25 reseñas",
+    },
+    story: {
+      eyebrow: "Una cabaña, no una habitación de hotel",
+      title: "Suelo rojo, mosquitero, y café en la mesa del jardín.",
+      p1: "El Ojoche es un apartamento con entrada propia: una habitación, un baño, una cocina pequeña y unos 35 metros cuadrados. Cocinas, duermes bajo un mosquitero, y en la mañana te sientas afuera entre las plantas.",
+      p2: "La casa está en Balgüe, a unos 900 metros del centro y a unos minutos a pie de los restaurantes. Los huéspedes la califican con 9,2. Limpieza: 9,8. Anfitrión: 9,9.",
+    },
+    facts: [
+      { label: "Huéspedes", value: "2" },
+      { label: "Habitación", value: "1" },
+      { label: "Baño", value: "1" },
+      { label: "Superficie", value: "35 m²" },
+      { label: "Cocina", value: "Cocina pequeña, refrigeradora, mesa" },
+      { label: "Afuera", value: "Jardín, porche, hamaca" },
+      { label: "Wifi", value: "Gratis" },
+      { label: "Mascotas", value: "Bienvenidas, sin cargo" },
+      { label: "Estacionamiento", value: "Gratis, privado, cerca" },
+      { label: "Pago", value: "Solo efectivo" },
+    ],
+    host: {
+      eyebrow: "Junior",
+      title: "El anfitrión vive en la isla.",
+      body: "Los huéspedes hablan de Junior y de su esposa como de personas que se fijan en lo que te hace falta. Junior también es guía: sube contigo al Maderas, consigue una bici o un taxi de vuelta al ferry. El masaje y los tratamientos se piden aparte.",
+    },
+    reviewsTitle: "Lo que los huéspedes se llevaron",
+    reviewsLead: "Fragmentos de reseñas públicas. Los puntajes salen de 25 estadías.",
+    reviews: [
+      {
+        name: "Kelly",
+        place: "Australia",
+        quote:
+          "Junior was an excellent host and always made sure we had everything we needed. The cabin is very cute and we loved having the use of the kitchen.",
+      },
+      {
+        name: "Alexandra",
+        place: "Canadá",
+        quote:
+          "It is so mindfully built and on the most beautiful land with a medicine herb garden. I am so glad I stayed there.",
+      },
+      {
+        name: "Corinne",
+        place: "Estados Unidos",
+        quote:
+          "Total immersion in the Ometepe lifestyle. Beautiful cabana, very exotic and island like. Comfortable bed, and a little kitchen.",
+      },
+      {
+        name: "Lewis",
+        place: "Reino Unido",
+        quote:
+          "Great spot to stay in Ometepe, perfect location with everything you need. Junior has lived on the island his whole life and is a very good tour guide.",
+      },
+      {
+        name: "Marina",
+        place: "Francia",
+        quote:
+          "Junior and his wife are great hosts. We did the Maderas volcano together and I learned a lot about the local culture and nature.",
+      },
+      {
+        name: "Aniek",
+        place: "Países Bajos",
+        quote:
+          "We booked for 4 nights but extended it for a whole week. It was so nice to have our own apartment and garden. Super clean.",
+      },
+    ],
+    scores: [
+      { label: "Anfitrión", value: "9,9" },
+      { label: "Limpieza", value: "9,8" },
+      { label: "Comodidad", value: "9,3" },
+      { label: "Ubicación", value: "9,1" },
+      { label: "Calidad-precio", value: "9,0" },
+      { label: "Instalaciones", value: "8,9" },
+    ],
+    homeCta: {
+      title: "Las fechas siguen libres hasta que Junior diga que sí.",
+      body: "Una solicitud no es una reserva. Eliges las noches, Junior confirma en persona, y pagas en efectivo al llegar. El precio depende de las fechas y no está fijado en este sitio.",
+      button: "Ir a la solicitud",
+    },
+    gallery: {
+      title: "Diecinueve fotos de la casa y de la isla",
+      lead: "La misma serie de la página de alquiler: la cabaña, el jardín, y lo que se ve cuando sales con Junior.",
+      all: "Todo",
+      house: "La casa",
+      garden: "El jardín",
+      island: "La isla",
+      open: "Ampliar foto",
+      close: "Cerrar",
+      prev: "Foto anterior",
+      next: "Foto siguiente",
+      count: "foto",
+    },
+    cabin: {
+      eyebrow: "La estadía",
+      title: "Lo que la casa te da, y lo que no promete.",
+      lead: "Una cama grande. Una ducha fría, que en esta isla molesta menos de lo que parece. Un ventilador, no aire acondicionado. Una cocina que alcanza para el café, la fruta y la cena.",
+      sleepTitle: "Dormir",
+      sleepBody:
+        "La habitación tiene paredes de bambú, suelo rojo y una cama con mosquitero. La casa es para dos. No hay cama extra ni cuna. Los niños son bienvenidos, si caben con ustedes en esa cama.",
+      kitchenTitle: "Cocinar",
+      kitchenBody:
+        "Hay una cocina pequeña con refrigeradora y una mesa. El desayuno no está incluido. El Bambú queda a unos minutos a pie, la pizzería un poco más lejos.",
+      outsideTitle: "Afuera",
+      outsideBody:
+        "El porche tiene hamaca y suelo rojo. El jardín es grava, piedra, bananos y flores. Los huéspedes también hablan de un jardín de hierbas medicinales. La vista desde la casa es el jardín, no el lago. El lago se ve cuando sales.",
+      rulesTitle: "Reglas de la casa",
+      rules: [
+        "Entrada de 14:00 a 20:00. Avisa antes a qué hora llegas.",
+        "Salida hasta las 11:00.",
+        "Máximo dos huéspedes.",
+        "No se fuma.",
+        "No hay fiestas.",
+        "Las mascotas pueden entrar, sin cargo extra.",
+        "Solo se paga en efectivo.",
+        "No hay edad mínima.",
+      ],
+      practicalTitle: "Datos prácticos",
+      practical: [
+        { label: "Dirección", value: "500 metros al norte de la entrada de la fábrica de chocolate El Pital, comarca Balgüe" },
+        { label: "Entrada", value: "14:00–20:00" },
+        { label: "Salida", value: "hasta las 11:00" },
+        { label: "Wifi", value: "Gratis" },
+        { label: "Estacionamiento", value: "Privado y gratis, un poco fuera del patio" },
+        { label: "Transporte", value: "De pago, si lo pides" },
+        { label: "Bici y carro", value: "Se alquilan con Junior" },
+        { label: "Masaje", value: "Si lo pides, también en pareja" },
+      ],
+    },
+    area: {
+      eyebrow: "Isla de Ometepe",
+      title: "Dos volcanes en un lago de agua dulce.",
+      lead: "Ometepe está en el Lago de Nicaragua. El Concepción y el Maderas ocupan cada uno una mitad de la isla. Balgüe queda al pie del Maderas, del lado este.",
+      p1: "Se llega en ferry desde San Jorge, cerca de Rivas. Desde Moyogalpa o San José del Sur se cruza la isla hasta Balgüe. Junior puede conseguir un taxi, también de vuelta al muelle.",
+      p2: "Las fotos del agua, la niebla y la laguna del cráter son de esas salidas, no de la ventana del cuarto. La casa está a la sombra del jardín.",
+      nearTitle: "Cerca",
+      near: [
+        { place: "Centro de Balgüe", distance: "900 m", note: "A pie" },
+        { place: "Restaurante El Bambú", distance: "750 m", note: "A pie" },
+        { place: "Pizzería Mediterranea", distance: "1,4 km", note: "A pie o en bici" },
+        { place: "Playa Santo Domingo", distance: "3,4 km", note: "La playa entre los volcanes" },
+        { place: "Cascada San Ramón", distance: "15 km", note: "Cascada en el Maderas" },
+        { place: "Chocolate El Pital", distance: "500 m", note: "La casa queda al norte de la entrada" },
+      ],
+      doTitle: "Lo que se hace desde aquí",
+      doItems: [
+        "Subir el Maderas con Junior, hasta la laguna del cráter en el bosque.",
+        "Salir en kayak por el agua quieta.",
+        "Ir en bici a Santo Domingo o más adentro de la isla.",
+        "Caminar, y si los perros se animan, se suman.",
+        "Pescar, o quedarte un rato en la isla, si te dan ganas.",
+      ],
+      mapTitle: "Dónde está la casa",
+      mapLink: "Abrir el mapa",
+      addressLabel: "Cómo llegar",
+      address:
+        "De la entrada a la fábrica de chocolate El Pital, 500 metros al norte, comarca Balgüe, Isla de Ometepe, Nicaragua.",
+    },
+    form: {
+      eyebrow: "Solicitud",
+      title: "Pide estas noches.",
+      lead: "Esto es una solicitud, no una reserva confirmada. Queda guardada en este navegador. Todavía no sale ningún mensaje para Junior. Copia el texto, o ábrelo en tu correo, y envíaselo tú.",
+      asideTitle: "Antes de enviar",
+      aside: [
+        "La casa es para dos personas.",
+        "El precio depende de las fechas. Aquí no está fijado.",
+        "Se paga al llegar, en efectivo.",
+        "Junior confirma en persona si esas noches están libres.",
+      ],
+      name: "Nombre",
+      email: "Correo",
+      phone: "Teléfono o WhatsApp",
+      phoneHint: "No es obligatorio. Sirve si Junior quiere escribirte pronto.",
+      checkIn: "Llegada",
+      checkOut: "Salida",
+      guests: "Huéspedes",
+      guestOne: "1 huésped",
+      guestTwo: "2 huéspedes",
+      arrival: "Hora de llegada",
+      arrivalUnset: "Elige una hora",
+      arrivalUnsure: "Todavía no sé",
+      pets: "Llevo una mascota",
+      note: "Mensaje para Junior",
+      noteHint: "El ferry, la comida, una caminata, una bici. Lo que tenga que saber.",
+      rules: "Leí las reglas: dos huéspedes, no fumar, no fiestas, pago en efectivo.",
+      submit: "Guardar esta solicitud",
+      errors: {
+        name: "Escribe tu nombre.",
+        email: "Esto no parece un correo.",
+        dates: "La salida tiene que ser después de la llegada.",
+        missing: "Elige la fecha de llegada y la de salida.",
+        past: "La llegada no puede estar en el pasado.",
+        arrival: "Elige una hora aproximada.",
+        rules: "Marca las reglas de la casa.",
+      },
+      successTitle: "La solicitud quedó en este navegador.",
+      successBody:
+        "No se envió nada. Copia el texto o abre tu correo y mándaselo a Junior. Hasta que él responda, las noches no están reservadas.",
+      copy: "Copiar la solicitud",
+      copied: "Copiado",
+      mail: "Abrir en el correo",
+      another: "Otra solicitud",
+      savedTitle: "Solicitudes en este navegador",
+      savedEmpty: "Todavía no hay solicitudes en este navegador.",
+      remove: "Quitar",
+      nights: "Noches",
+      petsYes: "Con mascota",
+      petsNo: "Sin mascota",
+      price: "Precio a consultar",
+    },
+    footer: {
+      line: "Cabaña El Ojoche · Balgüe, Isla de Ometepe",
+      note: "Alquiler directo. Este sitio no forma parte de Booking.com.",
+      booking: "La ficha de donde salen estas fotos",
+    },
+  },
+  en: {
+    skip: "Skip to content",
+    nav: { home: "The house", cabin: "The stay", area: "Ometepe", request: "Request" },
+    hero: {
+      kicker: "Balgüe · Ometepe Island",
+      title: "Cabaña El Ojoche",
+      lead: "A house of wood and bamboo, a hammock under the tiled roof, and a garden where the bananas hang over the table. The whole place is yours.",
+      primary: "Request these nights",
+      secondary: "See all 19 photos",
+      score: "9.2 · wonderful · 25 reviews",
+    },
+    story: {
+      eyebrow: "A cabin, not a hotel room",
+      title: "Red floor, mosquito net, and coffee at the garden table.",
+      p1: "El Ojoche is an apartment with its own entrance: one bedroom, one bathroom, a kitchenette and about 35 square metres. You cook, you sleep under a net, and in the morning you sit outside among the plants.",
+      p2: "The house is in Balgüe, about 900 metres from the village centre and a few minutes’ walk from restaurants. Guests score it 9.2. Cleanliness is 9.8. The host is 9.9.",
+    },
+    facts: [
+      { label: "Guests", value: "2" },
+      { label: "Bedroom", value: "1" },
+      { label: "Bathroom", value: "1" },
+      { label: "Size", value: "35 m²" },
+      { label: "Kitchen", value: "Kitchenette, fridge, dining table" },
+      { label: "Outside", value: "Garden, porch, hammock" },
+      { label: "Wifi", value: "Free" },
+      { label: "Pets", value: "Welcome, no extra charge" },
+      { label: "Parking", value: "Free, private, nearby" },
+      { label: "Payment", value: "Cash only" },
+    ],
+    host: {
+      eyebrow: "Junior",
+      title: "The host lives on the island.",
+      body: "Guests write about Junior and his wife as people who notice what you need. Junior is also a guide: he takes you up Maderas, sorts a bike, or a taxi back to the ferry. Massage can be arranged if you ask.",
+    },
+    reviewsTitle: "What guests took home",
+    reviewsLead: "Short lines from public reviews. The scores come from 25 stays.",
+    reviews: [
+      {
+        name: "Kelly",
+        place: "Australia",
+        quote:
+          "Junior was an excellent host and always made sure we had everything we needed. The cabin is very cute and we loved having the use of the kitchen.",
+      },
+      {
+        name: "Alexandra",
+        place: "Canada",
+        quote:
+          "It is so mindfully built and on the most beautiful land with a medicine herb garden. I am so glad I stayed there.",
+      },
+      {
+        name: "Corinne",
+        place: "United States",
+        quote:
+          "Total immersion in the Ometepe lifestyle. Beautiful cabana, very exotic and island like. Comfortable bed, and a little kitchen.",
+      },
+      {
+        name: "Lewis",
+        place: "United Kingdom",
+        quote:
+          "Great spot to stay in Ometepe, perfect location with everything you need. Junior has lived on the island his whole life and is a very good tour guide.",
+      },
+      {
+        name: "Marina",
+        place: "France",
+        quote:
+          "Junior and his wife are great hosts. We did the Maderas volcano together and I learned a lot about the local culture and nature.",
+      },
+      {
+        name: "Aniek",
+        place: "Netherlands",
+        quote:
+          "We booked for 4 nights but extended it for a whole week. It was so nice to have our own apartment and garden. Super clean.",
+      },
+    ],
+    scores: [
+      { label: "Host", value: "9.9" },
+      { label: "Cleanliness", value: "9.8" },
+      { label: "Comfort", value: "9.3" },
+      { label: "Location", value: "9.1" },
+      { label: "Value", value: "9.0" },
+      { label: "Facilities", value: "8.9" },
+    ],
+    homeCta: {
+      title: "The dates stay open until Junior says yes.",
+      body: "A request is not a reservation. You choose the nights, Junior confirms in person, and you pay cash when you arrive. The price depends on the dates and is not fixed on this site.",
+      button: "Go to the request",
+    },
+    gallery: {
+      title: "Nineteen photos of the house and the island",
+      lead: "The same set as on the rental listing: the cabin, the garden, and what you see when you head out with Junior.",
+      all: "All",
+      house: "The house",
+      garden: "The garden",
+      island: "The island",
+      open: "Enlarge photo",
+      close: "Close",
+      prev: "Previous photo",
+      next: "Next photo",
+      count: "photo",
+    },
+    cabin: {
+      eyebrow: "The stay",
+      title: "What the house gives you, and what it does not promise.",
+      lead: "One large bed. A cold shower, which guests on this island mind less than it sounds. A fan, not air conditioning. A kitchen enough for coffee, fruit and a supper.",
+      sleepTitle: "Sleep",
+      sleepBody:
+        "The bedroom has bamboo walls, a red floor and a bed with a mosquito net. The house is for two guests. There is no extra bed and no crib. Children are welcome, if the two of you fit in that bed.",
+      kitchenTitle: "Cook",
+      kitchenBody:
+        "There is a kitchenette with a fridge and a dining table. Breakfast is not included. El Bambú is a few minutes’ walk, the pizzeria a little farther.",
+      outsideTitle: "Outside",
+      outsideBody:
+        "The porch has a hammock and a red floor. The garden is gravel, stone, bananas and flowers. Guests also mention a medicinal herb garden. The view from the house is the garden, not the lake. You see the lake when you step out.",
+      rulesTitle: "House rules",
+      rules: [
+        "Check-in from 14:00 to 20:00. Tell the house what time you will arrive.",
+        "Check-out by 11:00.",
+        "Two guests at most.",
+        "No smoking.",
+        "No parties.",
+        "Pets are welcome, at no extra charge.",
+        "Cash only.",
+        "No minimum age.",
+      ],
+      practicalTitle: "Practical",
+      practical: [
+        { label: "Address", value: "500 metres north of the entrance to the El Pital chocolate factory, comarca Balgüe" },
+        { label: "Check-in", value: "14:00–20:00" },
+        { label: "Check-out", value: "by 11:00" },
+        { label: "Wifi", value: "Free" },
+        { label: "Parking", value: "Free private parking, just off the property" },
+        { label: "Shuttle", value: "Paid, if you ask" },
+        { label: "Bike and car", value: "Hire through Junior" },
+        { label: "Massage", value: "On request, including for two" },
+      ],
+    },
+    area: {
+      eyebrow: "Isla de Ometepe",
+      title: "Two volcanoes in a freshwater lake.",
+      lead: "Ometepe sits in Lake Nicaragua. Concepción and Maderas each take one half of the island. Balgüe is at the foot of Maderas, on the east side.",
+      p1: "You arrive by ferry from San Jorge, near Rivas. From Moyogalpa or San José del Sur you cross the island to Balgüe. Junior can arrange a taxi, including back to the boat.",
+      p2: "The photos of the water, the mist and the crater lake are from those outings, not from the bedroom window. The house itself sits in the shade of the garden.",
+      nearTitle: "Nearby",
+      near: [
+        { place: "Centre of Balgüe", distance: "900 m", note: "Walk" },
+        { place: "Restaurant El Bambú", distance: "750 m", note: "Walk" },
+        { place: "Pizzería Mediterranea", distance: "1.4 km", note: "Walk or cycle" },
+        { place: "Santo Domingo beach", distance: "3.4 km", note: "The beach between the volcanoes" },
+        { place: "San Ramón waterfall", distance: "15 km", note: "A waterfall on Maderas" },
+        { place: "El Pital chocolate", distance: "500 m", note: "The house is north of the entrance" },
+      ],
+      doTitle: "From here",
+      doItems: [
+        "Walk up Maderas with Junior, to the crater lake in the cloud forest.",
+        "Kayak on the still water.",
+        "Cycle to Santo Domingo or farther around the island.",
+        "Walk, with the dogs if they come along.",
+        "Fish, or spend an hour on the island itself, if you want that.",
+      ],
+      mapTitle: "Where the house is",
+      mapLink: "Open the map",
+      addressLabel: "How you get there",
+      address:
+        "De la entrada a la fábrica de chocolate El Pital, 500 metros al norte, comarca Balgüe, Isla de Ometepe, Nicaragua.",
+    },
+    form: {
+      eyebrow: "Request",
+      title: "Ask for these nights.",
+      lead: "This is a request, not a confirmed booking. It stays in this browser. Nothing is sent to Junior yet. Copy the text, or open it in your mail, and send it on yourself.",
+      asideTitle: "Before you send",
+      aside: [
+        "The house is for two people.",
+        "The price depends on the dates. It is not fixed here.",
+        "You pay on arrival, in cash.",
+        "Junior confirms in person whether the nights are free.",
+      ],
+      name: "Name",
+      email: "Email",
+      phone: "Phone or WhatsApp",
+      phoneHint: "Optional. Useful if Junior wants to reach you quickly.",
+      checkIn: "Arrival",
+      checkOut: "Departure",
+      guests: "Guests",
+      guestOne: "1 guest",
+      guestTwo: "2 guests",
+      arrival: "Arrival time",
+      arrivalUnset: "Choose a time",
+      arrivalUnsure: "Not sure yet",
+      pets: "I am bringing a pet",
+      note: "Note for Junior",
+      noteHint: "The ferry, food, a hike, a bike. Whatever he should know.",
+      rules: "I have read the house rules: two guests, no smoking, no parties, cash payment.",
+      submit: "Save this request",
+      errors: {
+        name: "Add your name.",
+        email: "That does not look like an email address.",
+        dates: "Departure has to be after arrival.",
+        missing: "Choose an arrival date and a departure date.",
+        past: "Arrival cannot be in the past.",
+        arrival: "Choose roughly when you will arrive.",
+        rules: "Tick the house rules.",
+      },
+      successTitle: "The request is stored in this browser.",
+      successBody:
+        "Nothing has been sent. Copy the text or open your mail app, and send it to Junior. Until he replies, the nights are not held.",
+      copy: "Copy the request",
+      copied: "Copied",
+      mail: "Open in your mail",
+      another: "Another request",
+      savedTitle: "Requests on this device",
+      savedEmpty: "No requests in this browser yet.",
+      remove: "Remove",
+      nights: "Nights",
+      petsYes: "Pet coming",
+      petsNo: "No pet",
+      price: "Price on request",
+    },
+    footer: {
+      line: "Cabaña El Ojoche · Balgüe, Isla de Ometepe",
+      note: "A direct rental. This site is not part of Booking.com.",
+      booking: "The listing these photos come from",
+    },
+  },
+}
