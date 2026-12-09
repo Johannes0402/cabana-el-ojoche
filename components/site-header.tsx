@@ -51,7 +51,7 @@ export function SiteHeader() {
           ))}
         </div>
         </div>
-        <nav className="mt-2 flex flex-wrap items-center gap-1 md:order-2 md:mt-0 md:min-w-0 md:flex-1 md:flex-nowrap" aria-label="Menu">
+        <nav className="mt-2 flex flex-wrap items-center gap-x-0.5 gap-y-1 md:order-2 md:mt-0 md:min-w-0 md:flex-1 md:flex-nowrap md:gap-1" aria-label="Menu">
           {links.map((link) => {
             const active = pathname === link.href
             return (
@@ -60,7 +60,7 @@ export function SiteHeader() {
                 href={link.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "shrink-0 rounded-full px-3 py-1.5 text-sm transition-colors",
+                  "shrink-0 rounded-full px-2 py-1.5 text-sm transition-colors md:px-3",
                   active
                     ? "bg-primary text-primary-foreground"
                     : "text-foreground/80 hover:bg-sand hover:text-foreground"
