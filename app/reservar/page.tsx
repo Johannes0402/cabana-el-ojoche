@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import { RequestForm } from "@/components/request-form"
 
 export const metadata: Metadata = {
-  title: "Solicitud · Cabaña El Ojoche",
+  title: "Reservar cabaña en Balgüe, Ometepe",
   description:
-    "Pide una estadía en Cabaña El Ojoche. Junior confirma las noches en persona.",
+    "Reserva Cabaña El Ojoche en Balgüe. Junior confirma las noches en persona. Nada queda apartado hasta que él diga que sí.",
 }
 
 export default function RequestPage() {

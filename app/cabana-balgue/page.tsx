@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import { CabinView } from "@/components/cabin-view"
 
 export const metadata: Metadata = {
-  title: "La estadía · Cabaña El Ojoche",
+  title: "Cabaña en Balgüe, Ometepe · El Ojoche",
   description:
-    "Una habitación, cocina pequeña, porche con hamaca y el jardín de Cabaña El Ojoche en Balgüe.",
+    "Hospedaje en Balgüe, Isla de Ometepe: una habitación, cocina, hamaca y jardín. Cabin in Balgüe. Reserva directo con Junior.",
 }
 
 export default function CabinPage() {

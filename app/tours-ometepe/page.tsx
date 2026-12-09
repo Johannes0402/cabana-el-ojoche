@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import { ServicesView } from "@/components/services-view"
 
 export const metadata: Metadata = {
-  title: "Tours · Cabaña El Ojoche",
+  title: "Tours en Ometepe · Volcán Concepción y scooter",
   description:
-    "Volcanes, kayak, café, petroglifos, Tierra Colorada y scooter con Junior en Balgüe.",
+    "Tours desde Balgüe: volcán Concepción, Maderas, kayak, café, petroglifos y alquiler de scooter con Junior.",
 }
 
 export default function ServicesPage() {
