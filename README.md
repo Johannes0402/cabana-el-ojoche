@@ -17,6 +17,8 @@ npm run dev
 
 Open daarna [http://127.0.0.1:4327](http://127.0.0.1:4327).
 
+De pagina’s heten `/` (de casa), `/cabana-balgue`, `/balgue`, `/tours-ometepe` en `/reservar`. Die namen volgen wat mensen in Google typen: Balgüe, tours op Ometepe, en de vulkaan Concepción. Er zijn geen doorverwijzingen vanaf andere adressen.
+
 Je hebt Node 20 of nieuwer nodig.
 
 De site is in het Spaans (Latijns-Amerikaans) en het Engels. De taalknoppen staan rechtsboven. Er is geen Nederlandse versie.

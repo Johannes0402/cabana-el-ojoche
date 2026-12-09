@@ -141,7 +141,7 @@ export type Copy = {
 export const copy: Record<Lang, Copy> = {
   es: {
     skip: "Ir al contenido",
-    nav: { home: "La casa", cabin: "Estadía", area: "Ometepe", services: "Tours", request: "Solicitud" },
+    nav: { home: "La casa", cabin: "Cabaña", area: "Balgüe", services: "Tours", request: "Reservar" },
     hero: {
       kicker: "Balgüe · Isla de Ometepe",
       title: "Cabaña El Ojoche",
@@ -463,7 +463,7 @@ export const copy: Record<Lang, Copy> = {
   },
   en: {
     skip: "Skip to content",
-    nav: { home: "The house", cabin: "The stay", area: "Ometepe", services: "Tours", request: "Request" },
+    nav: { home: "The house", cabin: "Cabin", area: "Balgüe", services: "Tours", request: "Book" },
     hero: {
       kicker: "Balgüe · Ometepe Island",
       title: "Cabaña El Ojoche",
