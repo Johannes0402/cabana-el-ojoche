@@ -106,18 +106,23 @@ export function ServicesView() {
         </ul>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-12 md:px-6">
-        <div className="rounded-3xl bg-moss px-6 py-10 text-primary-foreground md:px-10">
-          <h2 className="max-w-xl font-heading text-3xl">{t.services.ctaTitle}</h2>
-          <p className="mt-4 max-w-xl leading-relaxed text-primary-foreground/85">
-            {t.services.ctaBody}
-          </p>
-          <a
-            href={whatsapp}
-            className="mt-6 inline-flex h-12 items-center rounded-full bg-primary-foreground px-6 text-sm font-medium text-ink"
-          >
-            {t.services.whatsapp}
-          </a>
+      <section className="bg-clay text-white">
+        <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-14 md:grid-cols-[1.1fr_0.9fr] md:px-6">
+          <div>
+            <h2 className="max-w-xl font-heading text-4xl leading-tight">{t.services.ctaTitle}</h2>
+            <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/90">{t.services.ctaBody}</p>
+            <a
+              href={whatsapp}
+              className="mt-6 inline-flex h-12 items-center rounded-full bg-white px-6 text-sm font-medium text-ink"
+            >
+              {t.services.whatsapp}
+            </a>
+          </div>
+          <img
+            src="/photos/18-kajak.jpg"
+            alt=""
+            className="aspect-[4/3] w-full rounded-2xl object-cover shadow-[0_18px_40px_rgba(0,0,0,0.2)]"
+          />
         </div>
       </section>
     </article>

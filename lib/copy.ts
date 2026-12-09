@@ -133,6 +133,9 @@ export type Copy = {
     price: string
   }
   footer: { line: string; note: string; booking: string }
+  action: { stay: string; tours: string; hint: string }
+  pull: { value: string; label: string }[]
+  steps: { title: string; text: string }[]
 }
 
 export const copy: Record<Lang, Copy> = {
@@ -442,6 +445,21 @@ export const copy: Record<Lang, Copy> = {
       note: "Alquiler directo. Este sitio no forma parte de Booking.com.",
       booking: "La ficha de donde salen estas fotos",
     },
+    action: {
+      stay: "Pedir la cabaña",
+      tours: "Ver los tours",
+      hint: "Junior responde en persona. Nada queda reservado hasta que él diga que sí.",
+    },
+    pull: [
+      { value: "9,2", label: "Maravilloso · 25 reseñas" },
+      { value: "9,9", label: "Así califican al anfitrión" },
+      { value: "2", label: "La casa entera, para ustedes" },
+    ],
+    steps: [
+      { title: "Eliges las noches", text: "Fechas, huéspedes y una hora de llegada." },
+      { title: "Junior confirma", text: "Nada queda reservado hasta que él diga que sí." },
+      { title: "Pagas al llegar", text: "En efectivo. El precio depende de las fechas." },
+    ],
   },
   en: {
     skip: "Skip to content",
@@ -749,5 +767,20 @@ export const copy: Record<Lang, Copy> = {
       note: "A direct rental. This site is not part of Booking.com.",
       booking: "The listing these photos come from",
     },
+    action: {
+      stay: "Ask for the cabin",
+      tours: "See the tours",
+      hint: "Junior answers himself. Nothing is booked until he says yes.",
+    },
+    pull: [
+      { value: "9.2", label: "Wonderful · 25 reviews" },
+      { value: "9.9", label: "How guests score the host" },
+      { value: "2", label: "The whole house, for you" },
+    ],
+    steps: [
+      { title: "You pick the nights", text: "Dates, guests, and a time of arrival." },
+      { title: "Junior confirms", text: "Nothing is reserved until he says yes." },
+      { title: "You pay on arrival", text: "In cash. The price depends on the dates." },
+    ],
   },
 }
