@@ -152,6 +152,16 @@ export function RequestForm() {
       </h1>
       <p className="mt-5 max-w-2xl text-lg leading-relaxed">{t.form.lead}</p>
 
+      <ol className="mt-8 grid gap-3 md:grid-cols-3">
+        {t.steps.map((step, index) => (
+          <li key={step.title} className="rounded-2xl bg-sand px-4 py-4">
+            <p className="font-heading text-3xl text-clay">{index + 1}</p>
+            <p className="mt-1 font-medium text-ink">{step.title}</p>
+            <p className="mt-1 text-sm leading-relaxed text-foreground/75">{step.text}</p>
+          </li>
+        ))}
+      </ol>
+
       <div className="mt-10 grid items-start gap-8 lg:grid-cols-[0.85fr_1.15fr]">
         <aside className="overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
           <img

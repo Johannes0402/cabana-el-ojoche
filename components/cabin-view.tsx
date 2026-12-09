@@ -16,22 +16,33 @@ export function CabinView() {
       </h1>
       <p className="mt-5 max-w-2xl text-lg leading-relaxed">{t.cabin.lead}</p>
 
-      <div className="mt-10 grid gap-4 md:grid-cols-3">
-        <img
-          src="/photos/02-bed.jpg"
-          alt={photos[1].alt[lang]}
-          className="h-72 w-full rounded-2xl object-cover md:h-80"
-        />
+      <ul className="mt-8 grid gap-3 sm:grid-cols-3">
+        {t.pull.map((item) => (
+          <li key={item.label} className="rounded-2xl bg-sand px-4 py-3">
+            <p className="font-heading text-3xl text-clay">{item.value}</p>
+            <p className="mt-1 text-sm text-foreground/80">{item.label}</p>
+          </li>
+        ))}
+      </ul>
+
+      <div className="mt-10 grid gap-3 md:grid-cols-3">
         <img
           src="/photos/05-veranda.jpg"
           alt={photos[4].alt[lang]}
-          className="h-72 w-full rounded-2xl object-cover md:h-80"
+          className="h-72 w-full rounded-2xl object-cover md:col-span-2 md:h-[28rem]"
         />
-        <img
-          src="/photos/08-tuin.jpg"
-          alt={photos[7].alt[lang]}
-          className="h-72 w-full rounded-2xl object-cover md:h-80"
-        />
+        <div className="grid gap-3 md:h-[28rem] md:grid-rows-2">
+          <img
+            src="/photos/02-bed.jpg"
+            alt={photos[1].alt[lang]}
+            className="h-36 w-full rounded-2xl object-cover md:h-full"
+          />
+          <img
+            src="/photos/08-tuin.jpg"
+            alt={photos[7].alt[lang]}
+            className="h-36 w-full rounded-2xl object-cover md:h-full"
+          />
+        </div>
       </div>
 
       <div className="mt-14 grid gap-10 md:grid-cols-3">
@@ -80,7 +91,7 @@ export function CabinView() {
           </dl>
           <Link
             href="/aanvraag"
-            className="mt-6 inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white hover:bg-clay/90"
+            className="mt-6 inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white shadow-[0_10px_24px_rgba(180,90,40,0.35)] hover:bg-clay/90"
           >
             {t.hero.primary}
           </Link>

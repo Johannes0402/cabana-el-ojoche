@@ -100,6 +100,29 @@ export function AreaView() {
           {t.area.mapLink}
         </a>
       </section>
+
+      <section className="mt-12 bg-ink text-primary-foreground">
+        <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-12 md:flex-row md:items-center md:justify-between md:px-6">
+          <div>
+            <h2 className="font-heading text-3xl">{t.homeCta.title}</h2>
+            <p className="mt-3 max-w-xl text-primary-foreground/80">{t.action.hint}</p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href="/aanvraag"
+              className="inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white"
+            >
+              {t.action.stay}
+            </Link>
+            <Link
+              href="/servicios"
+              className="inline-flex h-12 items-center rounded-full border border-white/30 px-6 text-sm text-white"
+            >
+              {t.action.tours}
+            </Link>
+          </div>
+        </div>
+      </section>
     </article>
   )
 }

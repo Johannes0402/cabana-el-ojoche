@@ -18,7 +18,7 @@ export function HomeView() {
           className="absolute inset-0 h-full w-full object-cover object-[center_35%]"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/45 to-ink/15" />
-        <div className="relative mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-end px-4 pt-24 pb-12 md:px-6 md:pb-16">
+        <div className="relative mx-auto flex min-h-[92svh] max-w-6xl flex-col justify-end px-4 pt-24 pb-24 md:px-6 md:pb-28">
           <p className="text-sm tracking-[0.18em] text-primary-foreground/80 uppercase">
             {t.hero.kicker}
           </p>
@@ -31,7 +31,7 @@ export function HomeView() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
               href="/aanvraag"
-              className="inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white hover:bg-clay/90"
+              className="inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white shadow-[0_10px_24px_rgba(180,90,40,0.45)] hover:bg-clay/90"
             >
               {t.hero.primary}
             </Link>
@@ -42,8 +42,19 @@ export function HomeView() {
               {t.hero.secondary}
             </Link>
           </div>
-          <p className="mt-6 text-sm text-primary-foreground/80">{t.hero.score}</p>
         </div>
+      </section>
+
+      <section className="relative z-10 mx-auto -mt-8 grid max-w-6xl gap-3 px-4 sm:grid-cols-3 md:px-6">
+        {t.pull.map((item) => (
+          <div
+            key={item.label}
+            className="rounded-2xl bg-card px-5 py-4 shadow-[0_16px_40px_rgba(40,30,15,0.12)] ring-1 ring-foreground/10"
+          >
+            <p className="font-heading text-4xl text-clay">{item.value}</p>
+            <p className="mt-1 text-sm text-foreground/80">{item.label}</p>
+          </div>
+        ))}
       </section>
 
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-[1.1fr_0.9fr] md:px-6 md:py-24">
@@ -100,7 +111,7 @@ export function HomeView() {
             </p>
             <Link
               href="/servicios"
-              className="mt-5 inline-block text-sm underline decoration-primary-foreground/40 underline-offset-4 hover:decoration-primary-foreground"
+              className="mt-6 inline-flex h-11 items-center rounded-full bg-clay px-5 text-sm font-medium text-white hover:bg-clay/90"
             >
               {t.host.more}
             </Link>
@@ -120,10 +131,21 @@ export function HomeView() {
         <h2 className="font-heading text-4xl text-ink">{t.reviewsTitle}</h2>
         <p className="mt-3 max-w-2xl text-foreground/80">{t.reviewsLead}</p>
         <ul className="mt-8 grid gap-3 sm:grid-cols-3">
-          {t.scores.map((score) => (
-            <li key={score.label} className="rounded-xl bg-card px-4 py-4 ring-1 ring-foreground/10">
-              <p className="font-heading text-3xl text-ink">{score.value}</p>
-              <p className="mt-1 text-sm text-muted-foreground">{score.label}</p>
+          {t.scores.map((score, index) => (
+            <li
+              key={score.label}
+              className={
+                index === 0
+                  ? "rounded-xl bg-ink px-4 py-4 text-primary-foreground"
+                  : "rounded-xl bg-card px-4 py-4 ring-1 ring-foreground/10"
+              }
+            >
+              <p className={index === 0 ? "font-heading text-4xl text-clay" : "font-heading text-3xl text-ink"}>
+                {score.value}
+              </p>
+              <p className={index === 0 ? "mt-1 text-sm text-primary-foreground/75" : "mt-1 text-sm text-muted-foreground"}>
+                {score.label}
+              </p>
             </li>
           ))}
         </ul>
@@ -139,21 +161,23 @@ export function HomeView() {
         </ul>
       </section>
 
-      <section className="mx-auto grid max-w-6xl items-center gap-8 px-4 pb-8 md:grid-cols-2 md:px-6">
-        <img
-          src="/photos/16-zonsondergang.jpg"
-          alt={photos[15].alt[lang]}
-          className="aspect-[3/4] w-full rounded-2xl object-cover md:aspect-[4/5]"
-        />
-        <div>
-          <h2 className="font-heading text-4xl text-ink">{t.homeCta.title}</h2>
-          <p className="mt-4 leading-relaxed text-foreground/80">{t.homeCta.body}</p>
-          <Link
-            href="/aanvraag"
-            className="mt-6 inline-flex h-12 items-center rounded-full bg-primary px-6 text-sm font-medium text-primary-foreground hover:bg-primary/85"
-          >
-            {t.homeCta.button}
-          </Link>
+      <section className="bg-clay text-white">
+        <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-14 md:grid-cols-2 md:px-6 md:py-16">
+          <img
+            src="/photos/16-zonsondergang.jpg"
+            alt={photos[15].alt[lang]}
+            className="aspect-[4/3] w-full rounded-2xl object-cover shadow-[0_18px_40px_rgba(0,0,0,0.2)]"
+          />
+          <div>
+            <h2 className="font-heading text-4xl leading-tight sm:text-5xl">{t.homeCta.title}</h2>
+            <p className="mt-4 max-w-md text-lg leading-relaxed text-white/90">{t.homeCta.body}</p>
+            <Link
+              href="/aanvraag"
+              className="mt-6 inline-flex h-12 items-center rounded-full bg-white px-6 text-sm font-medium text-ink hover:bg-white/90"
+            >
+              {t.homeCta.button}
+            </Link>
+          </div>
         </div>
       </section>
     </>
