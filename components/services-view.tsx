@@ -3,8 +3,7 @@
 import Link from "next/link"
 import { useI18n } from "@/components/language"
 
-/** Swap this path when the dedicated services photo arrives. */
-const heroSrc = "/photos/10-kratermeer.jpg"
+const posterSrc = "/photos/tours-el-ojoche.jpg"
 const whatsapp = "https://wa.me/50587153670"
 const maps = "https://www.google.com/maps?cid=326895065897134768"
 
@@ -13,40 +12,42 @@ export function ServicesView() {
 
   return (
     <article>
-      <section className="relative min-h-[70svh] overflow-hidden">
-        <img
-          src={heroSrc}
-          alt=""
-          className="absolute inset-0 h-full w-full object-cover object-[center_40%]"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/35 to-ink/15" />
-        <div className="relative mx-auto flex min-h-[70svh] max-w-6xl flex-col justify-end px-4 pb-12 md:px-6">
-          <p className="text-sm tracking-[0.16em] text-primary-foreground/80 uppercase">
+      <section className="bg-ink px-4 pt-6 pb-8 md:px-6 md:pt-10 md:pb-12">
+        <div className="mx-auto max-w-6xl">
+          <p className="mb-4 text-sm tracking-[0.16em] text-primary-foreground/70 uppercase">
             {t.services.eyebrow}
           </p>
-          <h1 className="mt-3 max-w-3xl font-heading text-4xl leading-tight text-primary-foreground sm:text-6xl">
-            {t.services.title}
-          </h1>
-          <p className="mt-4 max-w-xl text-lg text-primary-foreground/90">{t.services.lead}</p>
-          <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a
-              href={whatsapp}
-              className="inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white hover:bg-clay/90"
-            >
-              {t.services.whatsapp}
-            </a>
-            <Link
-              href="/aanvraag"
-              className="inline-flex h-12 items-center rounded-full border border-white/40 px-6 text-sm text-white hover:bg-white/10"
-            >
-              {t.services.stay}
-            </Link>
-          </div>
-          <p className="mt-6 text-sm text-primary-foreground/80">{t.services.score}</p>
+          <img
+            src={posterSrc}
+            alt={t.services.posterAlt}
+            className="w-full rounded-2xl shadow-[0_28px_70px_rgba(0,0,0,0.45)]"
+          />
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-8 px-4 py-16 md:grid-cols-2 md:px-6">
+      <section className="mx-auto max-w-6xl px-4 py-12 md:px-6 md:py-16">
+        <h1 className="max-w-3xl font-heading text-4xl leading-tight text-ink sm:text-6xl">
+          {t.services.title}
+        </h1>
+        <p className="mt-4 max-w-2xl text-lg leading-relaxed">{t.services.lead}</p>
+        <div className="mt-8 flex flex-wrap items-center gap-3">
+          <a
+            href={whatsapp}
+            className="inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white hover:bg-clay/90"
+          >
+            {t.services.whatsapp}
+          </a>
+          <Link
+            href="/aanvraag"
+            className="inline-flex h-12 items-center rounded-full border border-ink/20 px-6 text-sm text-ink hover:bg-sand"
+          >
+            {t.services.stay}
+          </Link>
+        </div>
+        <p className="mt-6 text-sm text-muted-foreground">{t.services.score}</p>
+      </section>
+
+      <section className="mx-auto grid max-w-6xl gap-8 px-4 pb-16 md:grid-cols-2 md:px-6">
         <p className="text-lg leading-relaxed">{t.services.p1}</p>
         <p className="leading-relaxed text-foreground/80">{t.services.p2}</p>
       </section>

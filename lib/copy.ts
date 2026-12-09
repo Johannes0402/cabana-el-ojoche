@@ -84,6 +84,7 @@ export type Copy = {
     ctaTitle: string
     ctaBody: string
     maps: string
+    posterAlt: string
   }
   form: {
     eyebrow: string
@@ -304,34 +305,34 @@ export const copy: Record<Lang, Copy> = {
     },
     services: {
       eyebrow: "Ojoche Adventure · Balgüe",
-      title: "Volcanes, kayak y un scooter.",
-      lead: "Junior guía desde la misma casa. En Google el servicio figura como Ometepe, volcanos Tours & Scooter Rental. El Ojoche.",
+      title: "Tours y aventuras en la isla.",
+      lead: "El cartel de Junior: volcanes, kayak, café, petroglifos y la vista de Tierra Colorada y Punta Gorda. El scooter se pide aparte.",
       score: "5,0 · 21 reseñas en Google",
-      p1: "Quien fue con él escribe del Concepción, del Maderas, de la cascada San Ramón, del kayak al atardecer y del Río Istián. Nació en Balgüe. Para en el camino por una planta, un ave o un mono, y arma la salida aunque le escribas el día anterior.",
+      p1: "Quien fue con él escribe del Concepción, del Maderas, de la cascada San Ramón, del kayak al atardecer y del Río Istián. El cartel suma el tour de café, los petroglifos y Tierra Colorada con Punta Gorda. Nació en Balgüe, y arma la salida aunque le escribas el día anterior.",
       p2: "El precio no está fijado aquí. Se acuerda con Junior. El teléfono público de la ficha es +505 8715 3670, también por WhatsApp.",
       whatsapp: "Escribir por WhatsApp",
       stay: "Pedir la cabaña",
       offeringsTitle: "Lo que se pide",
       offerings: [
         {
-          title: "Volcán Concepción",
-          body: "Subida guiada. El sendero se pone empinado. Un grupo contó unas cinco horas. Junior dice antes qué comida y cuánta agua llevar.",
-        },
-        {
-          title: "Volcán Maderas",
-          body: "Caminata hasta la laguna del cráter, dentro del bosque. Es exigente, y hay tiempo para quedarse arriba. Zapatos cerrados, comida y agua.",
-        },
-        {
-          title: "Cascada San Ramón",
-          body: "La cascada en la ladera del Maderas. En las reseñas aparece junto con la subida al volcán.",
+          title: "Volcanes",
+          body: "El Concepción es empinado. Un grupo contó unas cinco horas. El Maderas llega a la laguna del cráter y es exigente. La cascada San Ramón está en esa ladera. Zapatos cerrados, comida y agua.",
         },
         {
           title: "Kayak",
           body: "Paseo en kayak, también al atardecer, y por el Río Istián. Aves, plantas y el agua quieta del lago.",
         },
         {
-          title: "Mirador y caminatas",
-          body: "Un mirador y caminatas más cortas. Junior conoce varios recorridos, no solo los dos volcanes.",
+          title: "Tour de café",
+          body: "Está en el cartel de Junior. El lugar y la hora no están publicados aquí. Se acuerdan con él.",
+        },
+        {
+          title: "Petroglifos",
+          body: "Una salida a ver piedras grabadas de la isla. En el cartel aparece la espiral. Junior confirma el sitio.",
+        },
+        {
+          title: "Tierra Colorada y Punta Gorda",
+          body: "La tierra roja y la vista hacia Punta Gorda, el mirador del cartel, al este de la isla.",
         },
         {
           title: "Scooter",
@@ -381,6 +382,8 @@ export const copy: Record<Lang, Copy> = {
       ctaBody:
         "Un mensaje no reserva el volcán ni el scooter. Junior confirma si ese día puede, y el precio.",
       maps: "Ver la ficha en Google",
+      posterAlt:
+        "Cartel de Ojoche Adventure: volcanes, kayak, tour de café, petroglifos y la vista de Tierra Colorada y Punta Gorda. WhatsApp +505 8715 3670.",
     },
     form: {
       eyebrow: "Solicitud",
@@ -609,34 +612,34 @@ export const copy: Record<Lang, Copy> = {
     },
     services: {
       eyebrow: "Ojoche Adventure · Balgüe",
-      title: "Volcanoes, a kayak, and a scooter.",
-      lead: "Junior guides from the same house. On Google the service is listed as Ometepe, volcanos Tours & Scooter Rental. El Ojoche.",
+      title: "Tours and adventures on the island.",
+      lead: "Junior’s poster: volcanoes, kayaking, coffee, petroglyphs, and the view at Tierra Colorada and Punta Gorda. The scooter is separate.",
       score: "5.0 · 21 Google reviews",
-      p1: "People who went with him write about Concepción, Maderas, San Ramón waterfall, sunset kayaking, and Río Istián. He was born in Balgüe. He stops for a plant, a bird, or a monkey, and he can set a trip up even if you write the day before.",
+      p1: "People who went with him write about Concepción, Maderas, San Ramón waterfall, sunset kayaking, and Río Istián. His poster also lists a coffee tour, petroglyphs, and Tierra Colorada with Punta Gorda. He was born in Balgüe, and he can set a trip up even if you write the day before.",
       p2: "The price is not fixed on this site. You agree it with Junior. The public number on the listing is +505 8715 3670, also on WhatsApp.",
       whatsapp: "Write on WhatsApp",
       stay: "Ask for the cabin",
       offeringsTitle: "What you can ask for",
       offerings: [
         {
-          title: "Concepción volcano",
-          body: "A guided climb. The trail gets steep. One group was out for about five hours. Junior tells you what food and how much water to bring.",
-        },
-        {
-          title: "Maderas volcano",
-          body: "A walk to the crater lake, in the forest. It is a hard hike, with time to stay at the top. Closed shoes, food, and water.",
-        },
-        {
-          title: "San Ramón waterfall",
-          body: "The waterfall on the side of Maderas. Reviews mention it together with the volcano hike.",
+          title: "Volcanoes",
+          body: "Concepción is steep. One group was out for about five hours. Maderas reaches the crater lake and is a hard hike. San Ramón waterfall is on that same slope. Closed shoes, food, and water.",
         },
         {
           title: "Kayak",
           body: "A kayak trip, including at sunset, and along Río Istián. Birds, plants, and the still water of the lake.",
         },
         {
-          title: "A viewpoint, and shorter walks",
-          body: "A lookout and easier walks. Junior knows more than the two volcanoes.",
+          title: "Coffee tour",
+          body: "It is on Junior’s poster. The place and the hour are not published here. You agree them with him.",
+        },
+        {
+          title: "Petroglyphs",
+          body: "A trip to see carved stones on the island. The poster shows the spiral stone. Junior confirms the site.",
+        },
+        {
+          title: "Tierra Colorada and Punta Gorda",
+          body: "The red earth and the view toward Punta Gorda, the lookout on the poster, on the east side of the island.",
         },
         {
           title: "Scooter",
@@ -686,6 +689,8 @@ export const copy: Record<Lang, Copy> = {
       ctaBody:
         "A message does not reserve the volcano or the scooter. Junior confirms whether he can that day, and the price.",
       maps: "See the Google listing",
+      posterAlt:
+        "Ojoche Adventure poster: volcanoes, kayaking, a coffee tour, petroglyphs, and the Tierra Colorada and Punta Gorda view. WhatsApp +505 8715 3670.",
     },
     form: {
       eyebrow: "Request",
