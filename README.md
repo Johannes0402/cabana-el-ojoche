@@ -2,7 +2,7 @@
 
 Persoonlijke verhuursite voor de cabaña van Junior in Balgüe, op Isla de Ometepe, Nicaragua. De teksten en de negentien foto’s komen van de openbare listing. Dit is een eigen site, geen onderdeel van Booking.com.
 
-Op de site staan het huis, de omgeving, en een aanvraagpagina. Een aanvraag is nog geen reservering. Hij blijft in de browser van de bezoeker staan, zodat die hem kan kopiëren of in zijn eigen mail kan openen. Er gaat vanaf deze site nog geen bericht naar de gastheer.
+Op de site staan het huis, de omgeving, de tours en de scooter van Junior, en een aanvraagpagina. Een aanvraag is nog geen reservering. Hij blijft in de browser van de bezoeker staan, zodat die hem kan kopiëren of in zijn eigen mail kan openen. Er gaat vanaf deze site nog geen bericht naar de gastheer.
 
 ## Lokaal draaien
 

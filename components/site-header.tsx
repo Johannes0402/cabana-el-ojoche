@@ -15,6 +15,7 @@ export function SiteHeader() {
     { href: "/", label: t.nav.home },
     { href: "/cabana", label: t.nav.cabin },
     { href: "/omgeving", label: t.nav.area },
+    { href: "/servicios", label: t.nav.services },
     { href: "/aanvraag", label: t.nav.request },
   ]
 
