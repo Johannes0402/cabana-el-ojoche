@@ -90,7 +90,7 @@ export function CabinView() {
             ))}
           </dl>
           <Link
-            href="/solicitud"
+            href="/reservar"
             className="mt-6 inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white shadow-[0_10px_24px_rgba(180,90,40,0.35)] hover:bg-clay/90"
           >
             {t.hero.primary}

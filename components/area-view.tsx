@@ -73,7 +73,7 @@ export function AreaView() {
               </li>
             ))}
           </ul>
-          <Link href="/servicios" className="mt-5 inline-block text-sm underline underline-offset-4">
+          <Link href="/tours-ometepe" className="mt-5 inline-block text-sm underline underline-offset-4">
             {t.area.servicesLink}
           </Link>
         </div>
@@ -109,13 +109,13 @@ export function AreaView() {
           </div>
           <div className="flex flex-wrap gap-3">
             <Link
-              href="/solicitud"
+              href="/reservar"
               className="inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white"
             >
               {t.action.stay}
             </Link>
             <Link
-              href="/servicios"
+              href="/tours-ometepe"
               className="inline-flex h-12 items-center rounded-full border border-white/30 px-6 text-sm text-white"
             >
               {t.action.tours}

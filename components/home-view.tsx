@@ -30,13 +30,13 @@ export function HomeView() {
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
-              href="/solicitud"
+              href="/reservar"
               className="inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white shadow-[0_10px_24px_rgba(180,90,40,0.45)] hover:bg-clay/90"
             >
               {t.hero.primary}
             </Link>
             <Link
-              href="/cabana#fotos"
+              href="/cabana-balgue#fotos"
               className="inline-flex h-12 items-center rounded-full border border-white/40 px-6 text-sm text-white hover:bg-white/10"
             >
               {t.hero.secondary}
@@ -92,7 +92,7 @@ export function HomeView() {
             <h2 className="font-heading text-4xl text-ink">{t.gallery.title}</h2>
             <p className="mt-3 max-w-2xl text-foreground/80">{t.gallery.lead}</p>
           </div>
-          <Link href="/cabana#fotos" className="text-sm underline underline-offset-4">
+          <Link href="/cabana-balgue#fotos" className="text-sm underline underline-offset-4">
             {t.hero.secondary}
           </Link>
         </div>
@@ -110,7 +110,7 @@ export function HomeView() {
               {t.host.body}
             </p>
             <Link
-              href="/servicios"
+              href="/tours-ometepe"
               className="mt-6 inline-flex h-11 items-center rounded-full bg-clay px-5 text-sm font-medium text-white hover:bg-clay/90"
             >
               {t.host.more}
@@ -172,7 +172,7 @@ export function HomeView() {
             <h2 className="font-heading text-4xl leading-tight sm:text-5xl">{t.homeCta.title}</h2>
             <p className="mt-4 max-w-md text-lg leading-relaxed text-white/90">{t.homeCta.body}</p>
             <Link
-              href="/solicitud"
+              href="/reservar"
               className="mt-6 inline-flex h-12 items-center rounded-full bg-white px-6 text-sm font-medium text-ink hover:bg-white/90"
             >
               {t.homeCta.button}
