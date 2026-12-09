@@ -12,7 +12,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
   return (
     <>
       <SiteHeader />
-      <main id="inhoud" className="flex-1">
+      <main id="contenido" className="flex-1">
         {children}
       </main>
       <SiteFooter className={roomForBar ? "pb-24" : undefined} />

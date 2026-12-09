@@ -1,12 +1,16 @@
 # Cabaña El Ojoche
 
-Persoonlijke verhuursite voor de cabaña van Junior in Balgüe, op Isla de Ometepe, Nicaragua. De teksten en de negentien foto’s komen van de openbare listing. Dit is een eigen site, geen onderdeel van Booking.com.
+Sitio de alquiler directo de la cabaña de Junior en Balgüe, Isla de Ometepe, Nicaragua. Los textos y las diecinueve fotos salen de la ficha pública. Este sitio es propio. No forma parte de Booking.com.
 
-Op de site staan het huis, de omgeving, de tours en de scooter van Junior, en een aanvraagpagina. Een aanvraag is nog geen reservering. Hij blijft in de browser van de bezoeker staan, zodat die hem kan kopiëren of in zijn eigen mail kan openen. Er gaat vanaf deze site nog geen bericht naar de gastheer.
+Direct rental site for Junior’s cabin in Balgüe, Ometepe Island, Nicaragua. The words and the nineteen photos come from the public listing. This is his own site. It is not part of Booking.com.
 
-## Lokaal draaien
+## Español
 
-Eerst de map clonen. `npm` moet in die map draaien, niet in je thuismap.
+En el sitio están la casa, Balgüe, los tours y el scooter de Junior, y una página para pedir las noches. Una solicitud no es una reserva. Queda guardada en el navegador de quien la escribe, para copiarla o abrirla en su correo. Desde este sitio todavía no sale ningún mensaje para Junior.
+
+### Verla en la computadora
+
+Primero clona la carpeta. `npm` tiene que correr dentro de esa carpeta, no en la carpeta personal.
 
 ```bash
 git clone https://github.com/Johannes0402/cabana-el-ojoche.git
@@ -15,14 +19,41 @@ npm install
 npm run dev
 ```
 
-Open daarna [http://127.0.0.1:4327](http://127.0.0.1:4327).
+Abre después [http://127.0.0.1:4327](http://127.0.0.1:4327).
 
-De pagina’s heten `/` (de casa), `/cabana-balgue`, `/balgue`, `/tours-ometepe` en `/reservar`. Die namen volgen wat mensen in Google typen: Balgüe, tours op Ometepe, en de vulkaan Concepción. Er zijn geen doorverwijzingen vanaf andere adressen.
+Hace falta Node 20 o más nuevo.
 
-Je hebt Node 20 of nieuwer nodig.
+Las páginas son `/` (la casa), `/cabana-balgue`, `/balgue`, `/tours-ometepe` y `/reservar`. Esos nombres siguen lo que la gente escribe en Google: Balgüe, tours en Ometepe y el volcán Concepción. No hay redirecciones desde otras direcciones.
 
-De site is in het Spaans (Latijns-Amerikaans) en het Engels. De taalknoppen staan rechtsboven. Er is geen Nederlandse versie.
+El sitio está en español de América Latina y en inglés. Los botones de idioma están arriba a la derecha.
 
-## Aanvraag
+### La solicitud
 
-De aanvragen worden in `localStorage` van die browser bewaard, onder de sleutel `ojoche-requests-v1`. Wis je de browsergegevens, dan zijn ze weg. Een mailbox of database is er nog niet.
+Las solicitudes se guardan en el `localStorage` de ese navegador, con la clave `ojoche-requests-v1`. Si se borran los datos del navegador, se pierden. Todavía no hay un buzón ni una base de datos.
+
+## English
+
+The site has the house, Balgüe, Junior’s tours and scooter, and a page to ask for nights. A request is not a booking. It stays in the visitor’s browser so they can copy it or open it in their own mail. This site does not send anything to Junior yet.
+
+### Run it on a computer
+
+Clone the folder first. `npm` has to run inside that folder, not in the home folder.
+
+```bash
+git clone https://github.com/Johannes0402/cabana-el-ojoche.git
+cd cabana-el-ojoche
+npm install
+npm run dev
+```
+
+Then open [http://127.0.0.1:4327](http://127.0.0.1:4327).
+
+You need Node 20 or newer.
+
+The pages are `/` (the house), `/cabana-balgue`, `/balgue`, `/tours-ometepe`, and `/reservar`. Those names follow what people type into Google: Balgüe, tours on Ometepe, and Concepción volcano. Other addresses are not redirected.
+
+The site is in Latin American Spanish and in English. The language buttons are at the top right.
+
+### The request
+
+Requests are stored in that browser’s `localStorage`, under the key `ojoche-requests-v1`. Clearing the browser data removes them. There is no mailbox or database yet.
