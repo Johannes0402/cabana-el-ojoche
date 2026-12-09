@@ -109,7 +109,7 @@ export function AreaView() {
           </div>
           <div className="flex flex-wrap gap-3">
             <Link
-              href="/aanvraag"
+              href="/solicitud"
               className="inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white"
             >
               {t.action.stay}

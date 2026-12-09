@@ -30,7 +30,7 @@ export function HomeView() {
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
-              href="/aanvraag"
+              href="/solicitud"
               className="inline-flex h-12 items-center rounded-full bg-clay px-6 text-sm font-medium text-white shadow-[0_10px_24px_rgba(180,90,40,0.45)] hover:bg-clay/90"
             >
               {t.hero.primary}
@@ -172,7 +172,7 @@ export function HomeView() {
             <h2 className="font-heading text-4xl leading-tight sm:text-5xl">{t.homeCta.title}</h2>
             <p className="mt-4 max-w-md text-lg leading-relaxed text-white/90">{t.homeCta.body}</p>
             <Link
-              href="/aanvraag"
+              href="/solicitud"
               className="mt-6 inline-flex h-12 items-center rounded-full bg-white px-6 text-sm font-medium text-ink hover:bg-white/90"
             >
               {t.homeCta.button}

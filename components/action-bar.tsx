@@ -9,7 +9,7 @@ const whatsapp = "https://wa.me/50587153670"
 export function ActionBar() {
   const { t } = useI18n()
   const pathname = usePathname()
-  if (pathname === "/aanvraag") return null
+  if (pathname === "/solicitud") return null
 
   const onTours = pathname.startsWith("/servicios")
 
@@ -21,7 +21,7 @@ export function ActionBar() {
         </p>
         {onTours ? (
           <Link
-            href="/aanvraag"
+            href="/solicitud"
             className="inline-flex h-11 items-center justify-center rounded-full border border-white/30 px-4 text-sm text-white hover:bg-white/10"
           >
             {t.action.stay}
@@ -43,7 +43,7 @@ export function ActionBar() {
           </a>
         ) : (
           <Link
-            href="/aanvraag"
+            href="/solicitud"
             className="inline-flex h-11 flex-1 items-center justify-center rounded-full bg-clay px-5 text-sm font-medium text-white shadow-[0_8px_20px_rgba(180,90,40,0.35)] hover:bg-clay/90 sm:flex-none"
           >
             {t.action.stay}
