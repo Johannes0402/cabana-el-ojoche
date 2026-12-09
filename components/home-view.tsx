@@ -98,6 +98,12 @@ export function HomeView() {
             <p className="mt-5 max-w-xl leading-relaxed text-primary-foreground/85">
               {t.host.body}
             </p>
+            <Link
+              href="/servicios"
+              className="mt-5 inline-block text-sm underline decoration-primary-foreground/40 underline-offset-4 hover:decoration-primary-foreground"
+            >
+              {t.host.more}
+            </Link>
           </div>
           <figure className="rounded-2xl bg-ink/30 p-6">
             <blockquote className="font-heading text-2xl leading-snug">

@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { useI18n } from "@/components/language"
 import { photos } from "@/lib/photos"
 
@@ -72,6 +73,9 @@ export function AreaView() {
               </li>
             ))}
           </ul>
+          <Link href="/servicios" className="mt-5 inline-block text-sm underline underline-offset-4">
+            {t.area.servicesLink}
+          </Link>
         </div>
       </section>
 

@@ -2,7 +2,7 @@ import type { Lang } from "@/lib/types"
 
 export type Copy = {
   skip: string
-  nav: { home: string; cabin: string; area: string; request: string }
+  nav: { home: string; cabin: string; area: string; services: string; request: string }
   hero: {
     kicker: string
     title: string
@@ -13,7 +13,7 @@ export type Copy = {
   }
   story: { eyebrow: string; title: string; p1: string; p2: string }
   facts: { label: string; value: string }[]
-  host: { eyebrow: string; title: string; body: string }
+  host: { eyebrow: string; title: string; body: string; more: string }
   reviewsTitle: string
   reviewsLead: string
   reviews: { name: string; place: string; quote: string }[]
@@ -61,6 +61,29 @@ export type Copy = {
     mapLink: string
     addressLabel: string
     address: string
+    servicesLink: string
+  }
+  services: {
+    eyebrow: string
+    title: string
+    lead: string
+    score: string
+    p1: string
+    p2: string
+    whatsapp: string
+    stay: string
+    offeringsTitle: string
+    offerings: { title: string; body: string }[]
+    alsoTitle: string
+    also: string[]
+    practicalTitle: string
+    practical: { label: string; value: string }[]
+    reviewsTitle: string
+    reviewsLead: string
+    reviews: { name: string; quote: string }[]
+    ctaTitle: string
+    ctaBody: string
+    maps: string
   }
   form: {
     eyebrow: string
@@ -114,7 +137,7 @@ export type Copy = {
 export const copy: Record<Lang, Copy> = {
   es: {
     skip: "Ir al contenido",
-    nav: { home: "La casa", cabin: "Estadía", area: "Ometepe", request: "Solicitud" },
+    nav: { home: "La casa", cabin: "Estadía", area: "Ometepe", services: "Tours", request: "Solicitud" },
     hero: {
       kicker: "Balgüe · Isla de Ometepe",
       title: "Cabaña El Ojoche",
@@ -145,6 +168,7 @@ export const copy: Record<Lang, Copy> = {
       eyebrow: "Junior",
       title: "El anfitrión vive en la isla.",
       body: "Los huéspedes hablan de Junior y de su esposa como de personas que se fijan en lo que te hace falta. Junior también es guía: sube contigo al Maderas, consigue una bici o un taxi de vuelta al ferry. El masaje y los tratamientos se piden aparte.",
+      more: "Ver los tours y el scooter",
     },
     reviewsTitle: "Lo que los huéspedes se llevaron",
     reviewsLead: "Fragmentos de reseñas públicas. Los puntajes salen de 25 estadías.",
@@ -276,6 +300,87 @@ export const copy: Record<Lang, Copy> = {
       addressLabel: "Cómo llegar",
       address:
         "De la entrada a la fábrica de chocolate El Pital, 500 metros al norte, comarca Balgüe, Isla de Ometepe, Nicaragua.",
+      servicesLink: "Las salidas con Junior, y el scooter",
+    },
+    services: {
+      eyebrow: "Ojoche Adventure · Balgüe",
+      title: "Volcanes, kayak y un scooter.",
+      lead: "Junior guía desde la misma casa. En Google el servicio figura como Ometepe, volcanos Tours & Scooter Rental. El Ojoche.",
+      score: "5,0 · 21 reseñas en Google",
+      p1: "Quien fue con él escribe del Concepción, del Maderas, de la cascada San Ramón, del kayak al atardecer y del Río Istián. Nació en Balgüe. Para en el camino por una planta, un ave o un mono, y arma la salida aunque le escribas el día anterior.",
+      p2: "El precio no está fijado aquí. Se acuerda con Junior. El teléfono público de la ficha es +505 8715 3670, también por WhatsApp.",
+      whatsapp: "Escribir por WhatsApp",
+      stay: "Pedir la cabaña",
+      offeringsTitle: "Lo que se pide",
+      offerings: [
+        {
+          title: "Volcán Concepción",
+          body: "Subida guiada. El sendero se pone empinado. Un grupo contó unas cinco horas. Junior dice antes qué comida y cuánta agua llevar.",
+        },
+        {
+          title: "Volcán Maderas",
+          body: "Caminata hasta la laguna del cráter, dentro del bosque. Es exigente, y hay tiempo para quedarse arriba. Zapatos cerrados, comida y agua.",
+        },
+        {
+          title: "Cascada San Ramón",
+          body: "La cascada en la ladera del Maderas. En las reseñas aparece junto con la subida al volcán.",
+        },
+        {
+          title: "Kayak",
+          body: "Paseo en kayak, también al atardecer, y por el Río Istián. Aves, plantas y el agua quieta del lago.",
+        },
+        {
+          title: "Mirador y caminatas",
+          body: "Un mirador y caminatas más cortas. Junior conoce varios recorridos, no solo los dos volcanes.",
+        },
+        {
+          title: "Scooter",
+          body: "La ficha de Google incluye alquiler de scooter. La tarifa del día no está publicada. Se pide directo.",
+        },
+      ],
+      alsoTitle: "También desde la casa",
+      also: [
+        "Bici y carro, si los necesitas para moverte.",
+        "Masaje, también en pareja.",
+        "Pesca, si te dan ganas.",
+      ],
+      practicalTitle: "Antes de salir",
+      practical: [
+        { label: "Teléfono", value: "+505 8715 3670" },
+        { label: "Dónde", value: "FFPM+4H, Balgüe, en la misma cabaña" },
+        { label: "Idioma", value: "Español e inglés" },
+        { label: "Aviso", value: "Se puede organizar el día anterior" },
+        { label: "Precio", value: "A consultar. Aquí no está fijado" },
+        { label: "Volcanes", value: "Zapatos cerrados, comida y bastante agua" },
+      ],
+      reviewsTitle: "Lo que cuentan de las salidas",
+      reviewsLead: "Fragmentos de reseñas públicas de la ficha de Google. Cinco estrellas, 21 reseñas.",
+      reviews: [
+        {
+          name: "Emily Barlow",
+          quote:
+            "We hiked Volcan Concepción with Junior and it was a really great experience. He is a calm, friendly and knowledgeable guide.",
+        },
+        {
+          name: "Kat",
+          quote:
+            "He took three of us to hike Maderas. We never felt rushed and we had plenty of time to relax in the crater.",
+        },
+        {
+          name: "Anita Sieben",
+          quote:
+            "I did two tours with him: the Maderas hike and San Ramón waterfall, plus sunset kayaking. The prices were reasonable.",
+        },
+        {
+          name: "Marie Lugo",
+          quote:
+            "Hicimos dos tours con Junior, el del mirador y el del kayak. Explica las aves y las plantas.",
+        },
+      ],
+      ctaTitle: "Escribe antes de contar con la salida.",
+      ctaBody:
+        "Un mensaje no reserva el volcán ni el scooter. Junior confirma si ese día puede, y el precio.",
+      maps: "Ver la ficha en Google",
     },
     form: {
       eyebrow: "Solicitud",
@@ -337,7 +442,7 @@ export const copy: Record<Lang, Copy> = {
   },
   en: {
     skip: "Skip to content",
-    nav: { home: "The house", cabin: "The stay", area: "Ometepe", request: "Request" },
+    nav: { home: "The house", cabin: "The stay", area: "Ometepe", services: "Tours", request: "Request" },
     hero: {
       kicker: "Balgüe · Ometepe Island",
       title: "Cabaña El Ojoche",
@@ -368,6 +473,7 @@ export const copy: Record<Lang, Copy> = {
       eyebrow: "Junior",
       title: "The host lives on the island.",
       body: "Guests write about Junior and his wife as people who notice what you need. Junior is also a guide: he takes you up Maderas, sorts a bike, or a taxi back to the ferry. Massage can be arranged if you ask.",
+      more: "See the tours and the scooter",
     },
     reviewsTitle: "What guests took home",
     reviewsLead: "Short lines from public reviews. The scores come from 25 stays.",
@@ -499,6 +605,87 @@ export const copy: Record<Lang, Copy> = {
       addressLabel: "How you get there",
       address:
         "De la entrada a la fábrica de chocolate El Pital, 500 metros al norte, comarca Balgüe, Isla de Ometepe, Nicaragua.",
+      servicesLink: "Junior’s outings, and the scooter",
+    },
+    services: {
+      eyebrow: "Ojoche Adventure · Balgüe",
+      title: "Volcanoes, a kayak, and a scooter.",
+      lead: "Junior guides from the same house. On Google the service is listed as Ometepe, volcanos Tours & Scooter Rental. El Ojoche.",
+      score: "5.0 · 21 Google reviews",
+      p1: "People who went with him write about Concepción, Maderas, San Ramón waterfall, sunset kayaking, and Río Istián. He was born in Balgüe. He stops for a plant, a bird, or a monkey, and he can set a trip up even if you write the day before.",
+      p2: "The price is not fixed on this site. You agree it with Junior. The public number on the listing is +505 8715 3670, also on WhatsApp.",
+      whatsapp: "Write on WhatsApp",
+      stay: "Ask for the cabin",
+      offeringsTitle: "What you can ask for",
+      offerings: [
+        {
+          title: "Concepción volcano",
+          body: "A guided climb. The trail gets steep. One group was out for about five hours. Junior tells you what food and how much water to bring.",
+        },
+        {
+          title: "Maderas volcano",
+          body: "A walk to the crater lake, in the forest. It is a hard hike, with time to stay at the top. Closed shoes, food, and water.",
+        },
+        {
+          title: "San Ramón waterfall",
+          body: "The waterfall on the side of Maderas. Reviews mention it together with the volcano hike.",
+        },
+        {
+          title: "Kayak",
+          body: "A kayak trip, including at sunset, and along Río Istián. Birds, plants, and the still water of the lake.",
+        },
+        {
+          title: "A viewpoint, and shorter walks",
+          body: "A lookout and easier walks. Junior knows more than the two volcanoes.",
+        },
+        {
+          title: "Scooter",
+          body: "The Google listing includes scooter rental. The day rate is not published. You ask him directly.",
+        },
+      ],
+      alsoTitle: "Also from the house",
+      also: [
+        "A bike or a car, if you need to get around.",
+        "A massage, including for two.",
+        "Fishing, if you want that.",
+      ],
+      practicalTitle: "Before you go",
+      practical: [
+        { label: "Phone", value: "+505 8715 3670" },
+        { label: "Where", value: "FFPM+4H, Balgüe, at the same cabin" },
+        { label: "Language", value: "Spanish and English" },
+        { label: "Notice", value: "Can be arranged the day before" },
+        { label: "Price", value: "On request. Not fixed here" },
+        { label: "Volcanoes", value: "Closed shoes, food, and plenty of water" },
+      ],
+      reviewsTitle: "What people say about the trips",
+      reviewsLead: "Short lines from public Google reviews. Five stars, 21 reviews.",
+      reviews: [
+        {
+          name: "Emily Barlow",
+          quote:
+            "We hiked Volcan Concepción with Junior and it was a really great experience. He is a calm, friendly and knowledgeable guide.",
+        },
+        {
+          name: "Kat",
+          quote:
+            "He took three of us to hike Maderas. We never felt rushed and we had plenty of time to relax in the crater.",
+        },
+        {
+          name: "Anita Sieben",
+          quote:
+            "I did two tours with him: the Maderas hike and San Ramón waterfall, plus sunset kayaking. The prices were reasonable.",
+        },
+        {
+          name: "Marie Lugo",
+          quote:
+            "Hicimos dos tours con Junior, el del mirador y el del kayak. Explica las aves y las plantas.",
+        },
+      ],
+      ctaTitle: "Write before you count on the trip.",
+      ctaBody:
+        "A message does not reserve the volcano or the scooter. Junior confirms whether he can that day, and the price.",
+      maps: "See the Google listing",
     },
     form: {
       eyebrow: "Request",
