@@ -13,10 +13,10 @@ export function SiteHeader() {
   const pathname = usePathname()
   const links = [
     { href: "/", label: t.nav.home },
-    { href: "/cabana", label: t.nav.cabin },
-    { href: "/ometepe", label: t.nav.area },
-    { href: "/servicios", label: t.nav.services },
-    { href: "/solicitud", label: t.nav.request },
+    { href: "/cabana-balgue", label: t.nav.cabin },
+    { href: "/balgue", label: t.nav.area },
+    { href: "/tours-ometepe", label: t.nav.services },
+    { href: "/reservar", label: t.nav.request },
   ]
 
   return (

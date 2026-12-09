@@ -9,9 +9,9 @@ const whatsapp = "https://wa.me/50587153670"
 export function ActionBar() {
   const { t } = useI18n()
   const pathname = usePathname()
-  if (pathname === "/solicitud") return null
+  if (pathname === "/reservar") return null
 
-  const onTours = pathname.startsWith("/servicios")
+  const onTours = pathname.startsWith("/tours-ometepe")
 
   return (
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-ink/95 text-primary-foreground shadow-[0_-12px_40px_rgba(0,0,0,0.18)] backdrop-blur-md">
@@ -21,14 +21,14 @@ export function ActionBar() {
         </p>
         {onTours ? (
           <Link
-            href="/solicitud"
+            href="/reservar"
             className="inline-flex h-11 items-center justify-center rounded-full border border-white/30 px-4 text-sm text-white hover:bg-white/10"
           >
             {t.action.stay}
           </Link>
         ) : (
           <Link
-            href="/servicios"
+            href="/tours-ometepe"
             className="inline-flex h-11 items-center justify-center rounded-full border border-white/30 px-4 text-sm text-white hover:bg-white/10"
           >
             {t.action.tours}
@@ -43,7 +43,7 @@ export function ActionBar() {
           </a>
         ) : (
           <Link
-            href="/solicitud"
+            href="/reservar"
             className="inline-flex h-11 flex-1 items-center justify-center rounded-full bg-clay px-5 text-sm font-medium text-white shadow-[0_8px_20px_rgba(180,90,40,0.35)] hover:bg-clay/90 sm:flex-none"
           >
             {t.action.stay}

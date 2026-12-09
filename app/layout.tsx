@@ -15,13 +15,13 @@ const fraunces = Fraunces({
 })
 
 export const metadata: Metadata = {
-  title: "Cabaña El Ojoche · Balgüe, Ometepe",
+  title: "Cabaña El Ojoche · Hospedaje en Balgüe, Ometepe",
   description:
-    "Una cabaña para dos en Balgüe, Isla de Ometepe. Cocina, jardín y porche. Pide la estadía directo con Junior.",
+    "Hospedaje en Balgüe, Isla de Ometepe. Cabaña para dos con cocina, jardín y porche. Cabin in Balgüe. Reserva directo con Junior.",
   openGraph: {
-    title: "Cabaña El Ojoche",
+    title: "Cabaña El Ojoche · Balgüe, Ometepe",
     description:
-      "Madera, bambú y un jardín de bananos en Balgüe, entre los volcanes de Ometepe.",
+      "Hospedaje en Balgüe, entre el volcán Maderas y el lago. Cocina, jardín y porche.",
     images: [
       {
         url: "/photos/01-cabana.jpg",

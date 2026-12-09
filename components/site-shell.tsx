@@ -7,7 +7,7 @@ import { SiteHeader } from "@/components/site-header"
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname()
-  const roomForBar = pathname !== "/solicitud"
+  const roomForBar = pathname !== "/reservar"
 
   return (
     <>
