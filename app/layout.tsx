@@ -1,8 +1,7 @@
 import type { Metadata } from "next"
 import { Fraunces, Outfit } from "next/font/google"
 import { LanguageProvider } from "@/components/language"
-import { SiteFooter } from "@/components/site-footer"
-import { SiteHeader } from "@/components/site-header"
+import { SiteShell } from "@/components/site-shell"
 import "./globals.css"
 
 const outfit = Outfit({
@@ -42,11 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <LanguageProvider>
-          <SiteHeader />
-          <main id="inhoud" className="flex-1">
-            {children}
-          </main>
-          <SiteFooter />
+          <SiteShell>{children}</SiteShell>
         </LanguageProvider>
       </body>
     </html>
