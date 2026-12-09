@@ -14,9 +14,9 @@ export function SiteHeader() {
   const links = [
     { href: "/", label: t.nav.home },
     { href: "/cabana", label: t.nav.cabin },
-    { href: "/omgeving", label: t.nav.area },
+    { href: "/ometepe", label: t.nav.area },
     { href: "/servicios", label: t.nav.services },
-    { href: "/aanvraag", label: t.nav.request },
+    { href: "/solicitud", label: t.nav.request },
   ]
 
   return (
