@@ -38,7 +38,7 @@ export function ServicesView() {
             {t.services.whatsapp}
           </a>
           <Link
-            href="/aanvraag"
+            href="/solicitud"
             className="inline-flex h-12 items-center rounded-full border border-ink/20 px-6 text-sm text-ink hover:bg-sand"
           >
             {t.services.stay}
